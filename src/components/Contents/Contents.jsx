@@ -18,6 +18,8 @@ function Contents({ onSelectPhotographer }) {
       } else {
         document.getElementById('photographer-section')?.scrollIntoView({ behavior: 'smooth' });
       }
+    } else if (id === '02') {
+      document.getElementById('videographer-section')?.scrollIntoView({ behavior: 'smooth' });
     }
   };
 
@@ -46,9 +48,9 @@ function Contents({ onSelectPhotographer }) {
           {items.map((item) => (
             <div 
               key={item.id} 
-              className={`contents-item ${item.id === '01' ? 'contents-item-clickable' : ''}`}
+              className={`contents-item ${(item.id === '01' || item.id === '02') ? 'contents-item-clickable' : ''}`}
               onClick={() => handleClickItem(item.id)}
-              title={item.id === '01' ? 'Nhấp để cuộn tới mục Photographer' : undefined}
+              title={item.id === '01' ? 'Nhấp để cuộn tới mục Photographer' : item.id === '02' ? 'Nhấp để cuộn tới mục Videographer' : undefined}
             >
               <div className="item-number">{item.id}</div>
               <div className="item-title">{item.title}</div>

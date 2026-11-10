@@ -3,7 +3,7 @@
   width: 100%;
   max-width: 1200px;
   margin: 0 auto;
-  padding: 60px 40px 90px;
+  padding: 60px 40px max(130px, 3.5cm);
   box-sizing: border-box;
 }
 

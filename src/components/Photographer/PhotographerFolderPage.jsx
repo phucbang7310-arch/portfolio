@@ -17,6 +17,7 @@ import {
 } from 'lucide-react';
 import StoryboardGallery from '../common/StoryboardGallery';
 import { photographerFolders } from '../../data/photographerFoldersData';
+import { videographerFolders } from '../../data/videographerFoldersData';
 import './PhotographerFolderPage.css';
 
 export default function PhotographerFolderPage({ 
@@ -26,6 +27,10 @@ export default function PhotographerFolderPage({
 }) {
   const [selectedAlbumTab, setSelectedAlbumTab] = useState('all');
 
+  // Xác định folder này thuộc mảng Photographer hay Videographer
+  const isVideoFolder = videographerFolders.some(f => f.id === folderId);
+  const activeFoldersList = isVideoFolder ? videographerFolders : photographerFolders;
+
   // Cuộn lên đầu trang mỗi khi đổi folder
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'instant' });
@@ -33,16 +38,16 @@ export default function PhotographerFolderPage({
   }, [folderId]);
 
   // Tìm folder hiện tại
-  const currentIndex = photographerFolders.findIndex(f => f.id === folderId);
-  const folder = currentIndex !== -1 ? photographerFolders[currentIndex] : photographerFolders[0];
+  const currentIndex = activeFoldersList.findIndex(f => f.id === folderId);
+  const folder = currentIndex !== -1 ? activeFoldersList[currentIndex] : activeFoldersList[0];
 
   // Tính folder trước / sau để điều hướng
   const prevFolder = currentIndex > 0 
-    ? photographerFolders[currentIndex - 1] 
-    : photographerFolders[photographerFolders.length - 1];
-  const nextFolder = currentIndex < photographerFolders.length - 1 
-    ? photographerFolders[currentIndex + 1] 
-    : photographerFolders[0];
+    ? activeFoldersList[currentIndex - 1] 
+    : activeFoldersList[activeFoldersList.length - 1];
+  const nextFolder = currentIndex < activeFoldersList.length - 1 
+    ? activeFoldersList[currentIndex + 1] 
+    : activeFoldersList[0];
 
   const isBlank = folder.isEmpty;
 
@@ -55,11 +60,11 @@ export default function PhotographerFolderPage({
 
   return (
     <div className="photographer-folder-page">
-      {/* ================= 1. ĐẦU TRANG MỚI: THUMBNAIL PHOTOGRAPHER ================= */}
+      {/* ================= 1. ĐẦU TRANG MỚI: THUMBNAIL PHOTOGRAPHER / VIDEOGRAPHER ================= */}
       <div className="folder-page-banner">
         <img 
-          src="/photographer-banner.png" 
-          alt="Photographer" 
+          src={isVideoFolder ? "/videographer-banner.png" : "/photographer-banner.png"} 
+          alt={isVideoFolder ? "Videographer" : "Photographer"} 
           className="folder-page-banner-img"
         />
       </div>
@@ -72,7 +77,7 @@ export default function PhotographerFolderPage({
               type="button" 
               className="back-btn"
               onClick={onBack}
-              title="Quay lại danh sách 6 thư mục"
+              title="Quay lại danh sách thư mục"
             >
               <ArrowLeft size={16} />
               <span>Quay lại tất cả thư mục</span>
@@ -81,23 +86,23 @@ export default function PhotographerFolderPage({
             <div className="breadcrumb-trail">
               <span className="crumb-link" onClick={onBack}>Portfolio</span>
               <span className="crumb-sep">/</span>
-              <span className="crumb-link" onClick={onBack}>Photographer</span>
+              <span className="crumb-link" onClick={onBack}>{isVideoFolder ? "Videographer" : "Photographer"}</span>
               <span className="crumb-sep">/</span>
               <span className="crumb-active">Folder {folder.number}: {folder.title}</span>
             </div>
           </div>
 
-          {/* Cụm 6 nút chuyển nhanh giữa các Folder */}
+          {/* Cụm nút chuyển nhanh giữa các Folder */}
           <div className="folder-quick-switcher">
             <span className="switcher-label">Chọn thư mục:</span>
             <div className="switcher-pills">
-              {photographerFolders.map((f) => (
+              {activeFoldersList.map((f) => (
                 <button
                   key={f.id}
                   type="button"
-                  className={`switcher-pill ${f.id === folder.id ? 'active' : ''} ${f.isEmpty ? 'pill-blank' : ''}`}
+                  className={`switcher-pill ${f.id === folder.id ? 'active' : ''}`}
                   onClick={() => onSelectFolder(f.id)}
-                  title={`${f.number}. ${f.title} ${f.isEmpty ? '(Trống)' : ''}`}
+                  title={`${f.number}. ${f.title}`}
                 >
                   <Folder size={12} className="pill-icon" />
                   <span>{f.number}</span>
@@ -176,7 +181,7 @@ export default function PhotographerFolderPage({
                 <div className="folder-badge-row">
                   <span className="folder-serial-badge">
                     <FolderOpen size={13} />
-                    FOLDER {folder.number} / 06
+                    FOLDER {folder.number} / {activeFoldersList.length < 10 ? `0${activeFoldersList.length}` : activeFoldersList.length}
                   </span>
                   <span className="folder-category-badge">
                     {folder.category}
@@ -370,7 +375,7 @@ export default function PhotographerFolderPage({
             onClick={onBack}
           >
             <Grid size={16} />
-            <span>Tất cả 6 thư mục</span>
+            <span>Tất cả thư mục</span>
           </button>
 
           <button 

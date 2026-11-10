@@ -13,14 +13,15 @@ import {
   trungThuDanLatImages
 } from './danLatStoryboardData';
 import {
-  caNhanImages,
-  profileImages,
+  conceptImages,
+  beautyConceptImages,
+  fresoImages,
   coupleImages,
-  coverConceptImages,
-  doAnSinhVienImages,
-  sanPhamImages,
-  suKienImages,
-  pscImages
+  comLeImages,
+  cosplayGameImages,
+  lookbookImages,
+  nhomImages,
+  soxterImages
 } from './toMoStudioStoryboardData';
 
 export const photographerFolders = [
@@ -184,41 +185,48 @@ export const photographerFolders = [
     ]
   },
 
-  // ================= FOLDER 3: TỜ MỜ STUDIO (8 GALLERY ẢNH) =================
+  // ================= FOLDER 3: TỜ MỜ STUDIO (9 GALLERY ẢNH) =================
   {
     id: 'to-mo-studio',
     number: '03',
     title: 'Tờ mờ studio',
     subtitle: 'Tờ mờ studio — TM STUDIO',
     category: 'Commercial & Studio',
-    tags: ['STUDIO', 'PHOTOGRAPHER', '8 BỘ SƯU TẬP'],
+    tags: ['STUDIO', 'PHOTOGRAPHER', '9 BỘ SƯU TẬP'],
     coverImage: '/to-mo-studio-banner.png',
     previewImages: [
       '/to-mo-studio-banner.png',
-      caNhanImages[0]?.src,
-      profileImages[0]?.src
+      conceptImages[0]?.src,
+      beautyConceptImages[0]?.src
     ],
-    photoCount: caNhanImages.length + profileImages.length + coupleImages.length + coverConceptImages.length + doAnSinhVienImages.length + sanPhamImages.length + suKienImages.length + pscImages.length,
+    photoCount: conceptImages.length + beautyConceptImages.length + fresoImages.length + coupleImages.length + comLeImages.length + cosplayGameImages.length + lookbookImages.length + nhomImages.length + soxterImages.length,
     date: '2024',
     client: 'Tờ mờ studio',
     role: 'Lead Photographer & Retoucher',
-    description: 'Dự án nhiếp ảnh và sản xuất hình ảnh thương hiệu cho Tờ mờ studio với 8 bộ sưu tập: Cá Nhân, Profile, Couple, Cover Concept, Đồ Án Sinh Viên, Sản Phẩm, Sự Kiện và PSC.',
+    description: 'Dự án nhiếp ảnh và sản xuất hình ảnh thương hiệu cho Tờ mờ studio với 9 bộ sưu tập: Concept, Beauty Concept, Freso, Couple, Cơm lệ, Cosplay Game, Lookbook, Nhóm và Soxter.',
     brandBanner: '/to-mo-studio-banner.png',
     isEmpty: false,
     albums: [
       {
-        id: 'ca-nhan',
-        title: 'Cá Nhân',
-        badge: `${caNhanImages.length} ảnh`,
-        description: 'Chụp ảnh chân dung cá nhân phong cách nghệ thuật, tự nhiên và tôn vinh cá tính riêng.',
-        images: caNhanImages
+        id: 'concept',
+        title: 'Concept',
+        badge: `${conceptImages.length} ảnh`,
+        description: 'Concept nghệ thuật ấn tượng, ánh sáng và màu sắc đậm chất thời trang và điện ảnh.',
+        images: conceptImages
       },
       {
-        id: 'profile',
-        title: 'Profile',
-        badge: `${profileImages.length} ảnh`,
-        description: 'Chân dung thương hiệu cá nhân, profile doanh nghiệp chuyên nghiệp và hiện đại.',
-        images: profileImages
+        id: 'beauty-concept',
+        title: 'Beauty Concept',
+        badge: `${beautyConceptImages.length} ảnh`,
+        description: 'Chụp ảnh chân dung beauty concept, tôn vinh vẻ đẹp tự nhiên và nghệ thuật.',
+        images: beautyConceptImages
+      },
+      {
+        id: 'freso',
+        title: 'Freso',
+        badge: `${fresoImages.length} ảnh`,
+        description: 'Bộ ảnh sản phẩm và thương hiệu Freso với phong cách hiện đại, chuyên nghiệp.',
+        images: fresoImages
       },
       {
         id: 'couple',
@@ -228,94 +236,40 @@ export const photographerFolders = [
         images: coupleImages
       },
       {
-        id: 'cover-concept',
-        title: 'Cover Concept',
-        badge: `${coverConceptImages.length} ảnh`,
-        description: 'Concept nghệ thuật ấn tượng, ánh sáng và màu sắc đậm chất thời trang và điện ảnh.',
-        images: coverConceptImages
+        id: 'com-le',
+        title: 'Cơm lệ',
+        badge: `${comLeImages.length} ảnh`,
+        description: 'Quay và chụp đồ án tốt nghiệp, thời trang và nghệ thuật thị giác sáng tạo.',
+        images: comLeImages
       },
       {
-        id: 'do-an-sinh-vien',
-        title: 'Đồ Án Sinh Viên',
-        badge: `${doAnSinhVienImages.length} ảnh`,
-        description: 'Quay và chụp đồ án tốt nghiệp, thời trang và nghệ thuật thị giác cho sinh viên.',
-        images: doAnSinhVienImages
+        id: 'cosplay-game',
+        title: 'Cosplay Game',
+        badge: `${cosplayGameImages.length} ảnh`,
+        description: 'Chụp ảnh cosplay game với trang phục, nhân vật độc đáo và góc máy sáng tạo.',
+        images: cosplayGameImages
       },
       {
-        id: 'san-pham',
-        title: 'Sản Phẩm',
-        badge: `${sanPhamImages.length} ảnh`,
-        description: 'Hình ảnh sản phẩm thương mại chỉn chu, góc máy sắc sảo và tôn vinh chất liệu.',
-        images: sanPhamImages
+        id: 'lookbook',
+        title: 'Lookbook',
+        badge: `${lookbookImages.length} ảnh`,
+        description: 'Bộ lookbook thời trang với phong cách đa dạng, màu sắc tinh tế và bố cục sắc sảo.',
+        images: lookbookImages
       },
       {
-        id: 'su-kien',
-        title: 'Sự Kiện',
-        badge: `${suKienImages.length} ảnh`,
-        description: 'Bắt trọn không khí sống động và những khoảnh khắc đáng nhớ tại các sự kiện.',
-        images: suKienImages
+        id: 'nhom',
+        title: 'Nhóm',
+        badge: `${nhomImages.length} ảnh`,
+        description: 'Chụp ảnh nhóm, sự kiện — bắt trọn không khí sống động và khoảnh khắc đáng nhớ.',
+        images: nhomImages
       },
       {
-        id: 'psc',
-        title: 'PSC',
-        badge: `${pscImages.length} ảnh`,
-        description: 'Phóng sự cưới ghi lại chân thực từng nụ cười, giọt nước mắt hạnh phúc trong ngày trọng đại.',
-        images: pscImages
+        id: 'soxter',
+        title: 'Soxter',
+        badge: `${soxterImages.length} ảnh`,
+        description: 'Phóng sự và bộ ảnh Soxter ghi lại chân thực từng khoảnh khắc đặc biệt.',
+        images: soxterImages
       }
     ]
-  },
-
-  // ================= FOLDER 4: TẠM THỜI ĐỂ TRỐNG =================
-  {
-    id: 'folder-04',
-    number: '04',
-    title: 'Folder 04',
-    subtitle: 'Dự án sắp cập nhật',
-    category: 'Đang cập nhật',
-    tags: ['SẮP CẬP NHẬT', 'COMING SOON'],
-    coverImage: null,
-    photoCount: 'Trống',
-    date: 'Upcoming',
-    client: '—',
-    role: 'Photographer',
-    description: 'Thư mục dự án đang trong quá trình chuẩn bị hình ảnh và sẽ sớm được cập nhật.',
-    isEmpty: true,
-    albums: []
-  },
-
-  // ================= FOLDER 5: TẠM THỜI ĐỂ TRỐNG =================
-  {
-    id: 'folder-05',
-    number: '05',
-    title: 'Folder 05',
-    subtitle: 'Dự án sắp cập nhật',
-    category: 'Đang cập nhật',
-    tags: ['SẮP CẬP NHẬT', 'COMING SOON'],
-    coverImage: null,
-    photoCount: 'Trống',
-    date: 'Upcoming',
-    client: '—',
-    role: 'Photographer',
-    description: 'Thư mục dự án đang trong quá trình chuẩn bị hình ảnh và sẽ sớm được cập nhật.',
-    isEmpty: true,
-    albums: []
-  },
-
-  // ================= FOLDER 6: TẠM THỜI ĐỂ TRỐNG =================
-  {
-    id: 'folder-06',
-    number: '06',
-    title: 'Folder 06',
-    subtitle: 'Dự án sắp cập nhật',
-    category: 'Đang cập nhật',
-    tags: ['SẮP CẬP NHẬT', 'COMING SOON'],
-    coverImage: null,
-    photoCount: 'Trống',
-    date: 'Upcoming',
-    client: '—',
-    role: 'Photographer',
-    description: 'Thư mục dự án đang trong quá trình chuẩn bị hình ảnh và sẽ sớm được cập nhật.',
-    isEmpty: true,
-    albums: []
   }
 ];

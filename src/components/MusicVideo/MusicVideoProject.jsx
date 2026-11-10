@@ -1,8 +1,9 @@
 import React from 'react';
 import PhotographerFolders from '../Photographer/PhotographerFolders';
+import VideographerFolders from '../Videographer/VideographerFolders';
 import './MusicVideoProject.css';
 
-function MusicVideoProject({ onOpenFolder }) {
+function MusicVideoProject({ onOpenFolder, onOpenVideoFolder }) {
   return (
     <section className="mv-project-section" id="photographer">
       {/* 1. Ảnh banner tiêu đề ở trên cùng (Thumbnail có chữ Photographer) */}
@@ -14,8 +15,20 @@ function MusicVideoProject({ onOpenFolder }) {
         />
       </div>
 
-      {/* 2. Dưới thumbnail: 6 Thư mục dự án Photographer */}
+      {/* 2. Dưới thumbnail: 3 Thư mục dự án Photographer */}
       <PhotographerFolders onOpenFolder={onOpenFolder} />
+
+      {/* 3. Banner Videographer tràn viền phía dưới mục PROJECT DIRECTORY */}
+      <div className="mv-banner videographer-banner" id="videographer-section">
+        <img 
+          src="/videographer-banner.png" 
+          alt="Videographer" 
+          className="mv-banner-img"
+        />
+      </div>
+
+      {/* 4. Dưới banner Videographer: 6 Thư mục dự án Videographer */}
+      <VideographerFolders onOpenFolder={onOpenVideoFolder || onOpenFolder} />
     </section>
   );
 }

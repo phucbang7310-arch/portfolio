@@ -17,6 +17,11 @@
     padding: 0;
 }
 
+/* Khoảng cách tối thiểu 3cm phía trên banner Videographer */
+.videographer-banner {
+    margin-top: max(120px, 3.2cm);
+}
+
 .mv-banner-img {
     width: 100%;
     height: auto;
