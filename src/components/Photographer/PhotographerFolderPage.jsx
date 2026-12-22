@@ -18,6 +18,7 @@ import {
 import StoryboardGallery from '../common/StoryboardGallery';
 import { photographerFolders } from '../../data/photographerFoldersData';
 import { videographerFolders } from '../../data/videographerFoldersData';
+import { creativeVisualFolders } from '../../data/creativeVisualFoldersData';
 import './PhotographerFolderPage.css';
 
 export default function PhotographerFolderPage({ 
@@ -27,9 +28,24 @@ export default function PhotographerFolderPage({
 }) {
   const [selectedAlbumTab, setSelectedAlbumTab] = useState('all');
 
-  // Xác định folder này thuộc mảng Photographer hay Videographer
+  // Xác định folder này thuộc mảng Photographer, Videographer hay Creative Visual
   const isVideoFolder = videographerFolders.some(f => f.id === folderId);
-  const activeFoldersList = isVideoFolder ? videographerFolders : photographerFolders;
+  const isCreativeVisualFolder = creativeVisualFolders.some(f => f.id === folderId);
+  const activeFoldersList = isVideoFolder
+    ? videographerFolders
+    : isCreativeVisualFolder
+      ? creativeVisualFolders
+      : photographerFolders;
+  const sectionLabel = isVideoFolder
+    ? 'Videographer'
+    : isCreativeVisualFolder
+      ? 'Creative Visual'
+      : 'Photographer';
+  const bannerSrc = isVideoFolder
+    ? '/videographer-banner.png'
+    : isCreativeVisualFolder
+      ? '/creative-visual-banner.jpg'
+      : '/photographer-banner.png';
 
   // Cuộn lên đầu trang mỗi khi đổi folder
   useEffect(() => {
@@ -60,11 +76,11 @@ export default function PhotographerFolderPage({
 
   return (
     <div className="photographer-folder-page">
-      {/* ================= 1. ĐẦU TRANG MỚI: THUMBNAIL PHOTOGRAPHER / VIDEOGRAPHER ================= */}
+      {/* ================= 1. ĐẦU TRANG MỚI: THUMBNAIL PHOTOGRAPHER / VIDEOGRAPHER / CREATIVE VISUAL ================= */}
       <div className="folder-page-banner">
         <img 
-          src={isVideoFolder ? "/videographer-banner.png" : "/photographer-banner.png"} 
-          alt={isVideoFolder ? "Videographer" : "Photographer"} 
+          src={bannerSrc} 
+          alt={sectionLabel} 
           className="folder-page-banner-img"
         />
       </div>
@@ -86,7 +102,7 @@ export default function PhotographerFolderPage({
             <div className="breadcrumb-trail">
               <span className="crumb-link" onClick={onBack}>Portfolio</span>
               <span className="crumb-sep">/</span>
-              <span className="crumb-link" onClick={onBack}>{isVideoFolder ? "Videographer" : "Photographer"}</span>
+              <span className="crumb-link" onClick={onBack}>{sectionLabel}</span>
               <span className="crumb-sep">/</span>
               <span className="crumb-active">Folder {folder.number}: {folder.title}</span>
             </div>

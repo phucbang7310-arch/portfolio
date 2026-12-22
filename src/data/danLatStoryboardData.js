@@ -1,166 +1,154 @@
-// Dữ liệu 8 Gallery ảnh dự án: Đan Lát Café
-// Nguồn ảnh: Google Drive folder 1gbhztmlMQC9mhN4OaA-ZiAMn_hP7LD61
-
-const toDriveUrl = (id) => `https://lh3.googleusercontent.com/d/${id}`;
-
-// ================= 1. Gallery: Hạt Dẻ Cười (26 ảnh) =================
-export const hatDeCuoiImages = [
-  {
-    id: 1,
-    src: toDriveUrl('18Y9XIXY_mj3tjYpinINSbzESQsYS1k0-'),
-    title: 'Hạt Dẻ Cười - 1',
-    alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02774.JPG)'
-  },
-  {
-    id: 2,
+npm
+{
+  id: 2,
     src: toDriveUrl('1Ub83ZXT4y08cNqYHxnjKQxv2yG0WcPOr'),
-    title: 'Hạt Dẻ Cười - 2',
-    alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02780.JPG)'
-  },
-  {
-    id: 3,
+      title: 'Hạt Dẻ Cười - 2',
+        alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02780.JPG)'
+},
+{
+  id: 3,
     src: toDriveUrl('1O8WM9dnJ5RXG7_58h1xWd2X4cK-OxAYA'),
-    title: 'Hạt Dẻ Cười - 3',
-    alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02783.JPG)'
-  },
-  {
-    id: 4,
+      title: 'Hạt Dẻ Cười - 3',
+        alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02783.JPG)'
+},
+{
+  id: 4,
     src: toDriveUrl('1675UgJLXB7u8NR3e8_iYoSWQf4R0Ppzi'),
-    title: 'Hạt Dẻ Cười - 4',
-    alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02794.JPG)'
-  },
-  {
-    id: 5,
+      title: 'Hạt Dẻ Cười - 4',
+        alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02794.JPG)'
+},
+{
+  id: 5,
     src: toDriveUrl('1dxhO5XogIsvpRMQRGlFm03SAN5YrcLXy'),
-    title: 'Hạt Dẻ Cười - 5',
-    alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02799.JPG)'
-  },
-  {
-    id: 6,
+      title: 'Hạt Dẻ Cười - 5',
+        alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02799.JPG)'
+},
+{
+  id: 6,
     src: toDriveUrl('1vG0kGuM5iVcI6SlCumoLujxIiaKhjlMI'),
-    title: 'Hạt Dẻ Cười - 6',
-    alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02805.JPG)'
-  },
-  {
-    id: 7,
+      title: 'Hạt Dẻ Cười - 6',
+        alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02805.JPG)'
+},
+{
+  id: 7,
     src: toDriveUrl('1ViirSP0D-3v6zSTW4SLDV3SsuhGgW5Pv'),
-    title: 'Hạt Dẻ Cười - 7',
-    alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02807.JPG)'
-  },
-  {
-    id: 8,
+      title: 'Hạt Dẻ Cười - 7',
+        alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02807.JPG)'
+},
+{
+  id: 8,
     src: toDriveUrl('18_lr7FXlYZH8-wSJnW8yXXRwGecqBCI8'),
-    title: 'Hạt Dẻ Cười - 8',
-    alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02844.JPG)'
-  },
-  {
-    id: 9,
+      title: 'Hạt Dẻ Cười - 8',
+        alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02844.JPG)'
+},
+{
+  id: 9,
     src: toDriveUrl('1jjC6xtXta3ER56V4xUQGebtlXdCC3RZS'),
-    title: 'Hạt Dẻ Cười - 9',
-    alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02858.JPG)'
-  },
-  {
-    id: 10,
+      title: 'Hạt Dẻ Cười - 9',
+        alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02858.JPG)'
+},
+{
+  id: 10,
     src: toDriveUrl('1GKf84dLY6aGB2p4G2COKwg8iY1nshAM5'),
-    title: 'Hạt Dẻ Cười - 10',
-    alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02874.JPG)'
-  },
-  {
-    id: 11,
+      title: 'Hạt Dẻ Cười - 10',
+        alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02874.JPG)'
+},
+{
+  id: 11,
     src: toDriveUrl('1r0fwH6CxO2-EbMGal4-8Xvq6te1UO6c8'),
-    title: 'Hạt Dẻ Cười - 11',
-    alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02880.JPG)'
-  },
-  {
-    id: 12,
+      title: 'Hạt Dẻ Cười - 11',
+        alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02880.JPG)'
+},
+{
+  id: 12,
     src: toDriveUrl('1dqz9CRa30KYEDIcsuOOqSpPzZdsMSN1q'),
-    title: 'Hạt Dẻ Cười - 12',
-    alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02898.JPG)'
-  },
-  {
-    id: 13,
+      title: 'Hạt Dẻ Cười - 12',
+        alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02898.JPG)'
+},
+{
+  id: 13,
     src: toDriveUrl('11xqlPcJhvglkl6mWRoYoHpJ8w72qOu-D'),
-    title: 'Hạt Dẻ Cười - 13',
-    alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02907.JPG)'
-  },
-  {
-    id: 14,
+      title: 'Hạt Dẻ Cười - 13',
+        alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02907.JPG)'
+},
+{
+  id: 14,
     src: toDriveUrl('1WuSxBOpR-ZeNAhm06UAmGR0U1xhx5izC'),
-    title: 'Hạt Dẻ Cười - 14',
-    alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02909.JPG)'
-  },
-  {
-    id: 15,
+      title: 'Hạt Dẻ Cười - 14',
+        alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02909.JPG)'
+},
+{
+  id: 15,
     src: toDriveUrl('1JhFxLa6r9XceyaxtEki-yesF5zpBpcHc'),
-    title: 'Hạt Dẻ Cười - 15',
-    alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02932.JPG)'
-  },
-  {
-    id: 16,
+      title: 'Hạt Dẻ Cười - 15',
+        alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02932.JPG)'
+},
+{
+  id: 16,
     src: toDriveUrl('1BSCJNfoEsHyISddyWVjC5-yVeZ7BjKTY'),
-    title: 'Hạt Dẻ Cười - 16',
-    alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02945.JPG)'
-  },
-  {
-    id: 17,
+      title: 'Hạt Dẻ Cười - 16',
+        alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02945.JPG)'
+},
+{
+  id: 17,
     src: toDriveUrl('1nvCkwvR9CYGY1HsD25-fJdPELO5Xm0HT'),
-    title: 'Hạt Dẻ Cười - 17',
-    alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02946.JPG)'
-  },
-  {
-    id: 18,
+      title: 'Hạt Dẻ Cười - 17',
+        alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02946.JPG)'
+},
+{
+  id: 18,
     src: toDriveUrl('1WLejEBb0QXFfMPql7ZhtY93aZqyvhMfN'),
-    title: 'Hạt Dẻ Cười - 18',
-    alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02952.JPG)'
-  },
-  {
-    id: 19,
+      title: 'Hạt Dẻ Cười - 18',
+        alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02952.JPG)'
+},
+{
+  id: 19,
     src: toDriveUrl('1HadHAzNcEs6MkjNFQvACbkvmWrGUQ8rS'),
-    title: 'Hạt Dẻ Cười - 19',
-    alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02965.JPG)'
-  },
-  {
-    id: 20,
+      title: 'Hạt Dẻ Cười - 19',
+        alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02965.JPG)'
+},
+{
+  id: 20,
     src: toDriveUrl('12tEEd_P31W0vIk10gcMqbq2r0Z01JC9F'),
-    title: 'Hạt Dẻ Cười - 20',
-    alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02971.JPG)'
-  },
-  {
-    id: 21,
+      title: 'Hạt Dẻ Cười - 20',
+        alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02971.JPG)'
+},
+{
+  id: 21,
     src: toDriveUrl('1LOlZVSkx_AUQYHouNk7yj83ZnqeNTcur'),
-    title: 'Hạt Dẻ Cười - 21',
-    alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02976.JPG)'
-  },
-  {
-    id: 22,
+      title: 'Hạt Dẻ Cười - 21',
+        alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02976.JPG)'
+},
+{
+  id: 22,
     src: toDriveUrl('1joHTWjxFYLhgHgnzMEEfRoUusvYGBMS2'),
-    title: 'Hạt Dẻ Cười - 22',
-    alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02992.JPG)'
-  },
-  {
-    id: 23,
+      title: 'Hạt Dẻ Cười - 22',
+        alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC02992.JPG)'
+},
+{
+  id: 23,
     src: toDriveUrl('1D1iBkht2-dhBbiLacL0nodrVc2wgEeBm'),
-    title: 'Hạt Dẻ Cười - 23',
-    alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC03000.JPG)'
-  },
-  {
-    id: 24,
+      title: 'Hạt Dẻ Cười - 23',
+        alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC03000.JPG)'
+},
+{
+  id: 24,
     src: toDriveUrl('1TFfCY9fyBn-0HOSJtu1UYP5fZXKMVN8o'),
-    title: 'Hạt Dẻ Cười - 24',
-    alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC03007.JPG)'
-  },
-  {
-    id: 25,
+      title: 'Hạt Dẻ Cười - 24',
+        alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC03007.JPG)'
+},
+{
+  id: 25,
     src: toDriveUrl('16syww8EnvMADNe2Wj9-wExgcnuraAQj6'),
-    title: 'Hạt Dẻ Cười - 25',
-    alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC03014.JPG)'
-  },
-  {
-    id: 26,
+      title: 'Hạt Dẻ Cười - 25',
+        alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC03014.JPG)'
+},
+{
+  id: 26,
     src: toDriveUrl('1tfbfFpMvT309FOXwP72tZtcbwQI7MLMK'),
-    title: 'Hạt Dẻ Cười - 26',
-    alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC03017.JPG)'
-  },
+      title: 'Hạt Dẻ Cười - 26',
+        alt: 'Đan Lát Café - Hạt Dẻ Cười (DSC03017.JPG)'
+},
 ];
 
 // ================= 2. Gallery: Noel (50 ảnh) =================

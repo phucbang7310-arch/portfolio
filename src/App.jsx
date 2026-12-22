@@ -6,6 +6,8 @@ import Hero from './components/Hero/Hero';
 
 import MusicVideoProject from './components/MusicVideo/MusicVideoProject';
 import PhotographerFolderPage from './components/Photographer/PhotographerFolderPage';
+import { videographerFolders } from './data/videographerFoldersData';
+import { creativeVisualFolders } from './data/creativeVisualFoldersData';
 import CampaignProjects from './components/Campaign/CampaignProjects';
 import EventProjects from './components/EventProjects/EventProjects';
 import SocialAssetsProject from './components/SocialAssetsProject/SocialAssetsProject';
@@ -49,10 +51,16 @@ function App() {
 
   // Quay lại trang danh mục chính
   const handleBackToMain = () => {
-    window.location.hash = 'photographer-section';
+    const targetSectionId = videographerFolders.some(f => f.id === activeFolderId)
+      ? 'videographer-section'
+      : creativeVisualFolders.some(f => f.id === activeFolderId)
+        ? 'creative-visual-section'
+        : 'photographer-section';
+
+    window.location.hash = targetSectionId;
     setActiveFolderId(null);
     setTimeout(() => {
-      document.getElementById('photographer-section')?.scrollIntoView({ behavior: 'smooth' });
+      document.getElementById(targetSectionId)?.scrollIntoView({ behavior: 'smooth' });
     }, 60);
   };
 

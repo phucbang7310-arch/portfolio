@@ -5,7 +5,7 @@ function Contents({ onSelectPhotographer }) {
   const items = [
     { id: '01', title: 'Photographer' },
     { id: '02', title: 'Videographer' },
-    { id: '03', title: 'Creative Concept' },
+    { id: '03', title: 'Creative Visual' },
     { id: '04', title: 'Production Assistant' },
     { id: '05', title: 'Editor' },
     { id: '06', title: 'Project Manager' },
@@ -20,6 +20,8 @@ function Contents({ onSelectPhotographer }) {
       }
     } else if (id === '02') {
       document.getElementById('videographer-section')?.scrollIntoView({ behavior: 'smooth' });
+    } else if (id === '03') {
+      document.getElementById('creative-visual-section')?.scrollIntoView({ behavior: 'smooth' });
     }
   };
 
@@ -48,9 +50,17 @@ function Contents({ onSelectPhotographer }) {
           {items.map((item) => (
             <div 
               key={item.id} 
-              className={`contents-item ${(item.id === '01' || item.id === '02') ? 'contents-item-clickable' : ''}`}
+              className={`contents-item ${(item.id === '01' || item.id === '02' || item.id === '03') ? 'contents-item-clickable' : ''}`}
               onClick={() => handleClickItem(item.id)}
-              title={item.id === '01' ? 'Nhấp để cuộn tới mục Photographer' : item.id === '02' ? 'Nhấp để cuộn tới mục Videographer' : undefined}
+              title={
+                item.id === '01'
+                  ? 'Nhấp để cuộn tới mục Photographer'
+                  : item.id === '02'
+                    ? 'Nhấp để cuộn tới mục Videographer'
+                    : item.id === '03'
+                      ? 'Nhấp để cuộn tới mục Creative Visual'
+                      : undefined
+              }
             >
               <div className="item-number">{item.id}</div>
               <div className="item-title">{item.title}</div>
